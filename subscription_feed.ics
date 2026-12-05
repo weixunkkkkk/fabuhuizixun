@@ -6,49 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:新品/科技发布会追踪
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:c5413e67fda667c5d843767f172cbf652ed025ed@launch-calendar-bot
-DTSTAMP:20261204T012347Z
-SUMMARY:[手机新品] 麦芒 50 手机发布（具体时间待定）
-DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
- lendar/event_detail.html?id=5308&noapp=1\n识别到的时间：12月03
- 日 00:00\n可信度分数：9\nhttps://img.ithome.com/app/calendar/even
- t_detail.html?id=5308&noapp=1
-CATEGORIES:手机新品
-LOCATION:线上
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-END:VEVENT
-BEGIN:VEVENT
-UID:2e40d3874acaa996148133b8b5ea06bc1344b9db@launch-calendar-bot
-DTSTAMP:20261204T012347Z
-SUMMARY:[科技数码] 美国国会就 AI 议题举行听证会，黄仁
- 勋出席作证（具体时间待定）
-DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
- lendar/event_detail.html?id=5252&noapp=1\n识别到的时间：12月03
- 日 00:00\n可信度分数：9\nhttps://img.ithome.com/app/calendar/even
- t_detail.html?id=5252&noapp=1
-CATEGORIES:科技数码
-LOCATION:美国华盛顿特区
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-END:VEVENT
-BEGIN:VEVENT
-UID:c166fe06a4c6564a1ea0df4773f27a2bc08a96e3@launch-calendar-bot
-DTSTAMP:20261204T012347Z
-SUMMARY:[科技数码] 联想拯救者限量发放《辐射：新维加
- 斯》Steam 激活码
-DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
- lendar/event_detail.html?id=5094&noapp=1\n识别到的时间：12月03
- 日 01:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
- nt_detail.html?id=5094&noapp=1
-CATEGORIES:科技数码
-LOCATION:线上
-DTSTART:20261202T170000Z
-DTEND:20261202T180000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:f5a313aa4fbb818a3b238508623cedcb8bb447e7@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 米哈游生活模拟游戏《星布谷地》正
  式开服
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -62,7 +21,7 @@ DTEND:20261204T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5d44a5302f9f99889386542aed8dbe3bafb6539f@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 华为WATCH Air 智能手表正式开售
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5254&noapp=1\n识别到的时间：12月04
@@ -75,7 +34,7 @@ DTEND:20261204T030800Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7230abeecf1e4ef4b4aeb2b999f758c54b7cade7@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[电脑新品] 华硕 ProArt Display OLED PA27UCDV 显示器发售
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5282&noapp=1\n识别到的时间：12月04
@@ -88,7 +47,7 @@ DTEND:20261204T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1cac8f1d36b8dd34f51b4a93a8767fd6299e66c4@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 国内航线燃油附加费变更
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5301&noapp=1\n识别到的时间：12月05
@@ -101,7 +60,7 @@ DTEND:20261204T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:0b462286c771bf5a2f76fd3c382823a36b39f6b3@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 寻仙之夜·仙剑大型嘉年华（具体时间
  待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -114,8 +73,22 @@ DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 END:VEVENT
 BEGIN:VEVENT
+UID:0ba53e0d68bbfbacdde5eb6b2ffd9dde6c026ee5@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[科技数码] 迈从 K99 V3「桃啵啵」「芋啵啵」配色
+ 全平台开售
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5325&noapp=1\n识别到的时间：12月05
+ 日 00:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5325&noapp=1
+CATEGORIES:科技数码
+LOCATION:线上
+DTSTART:20261204T160000Z
+DTEND:20261204T170000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:4c0eb94954faec2d8e28f2096372815cd5f1ead9@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《仙剑奇侠传四：重制》相关情报公
  布活动
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -129,7 +102,7 @@ DTEND:20261205T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c97fee76c32b96ea2cf03be99119acf52753304b@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 2026 央视《鸿蒙星光盛典》
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=4997&noapp=1\n识别到的时间：12月05
@@ -142,7 +115,7 @@ DTEND:20261205T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ee74f49dcc0753b45e8ed9ce2c7b6cfdee98cd@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 吉利星越 L PLUS 上市发布会（具体时
  间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -156,7 +129,7 @@ DTEND;VALUE=DATE:20261207
 END:VEVENT
 BEGIN:VEVENT
 UID:c64878baf5c2233e6d265d3404e430607e93c8d6@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 2027 款英仕派上市
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5319&noapp=1\n识别到的时间：12月06
@@ -169,7 +142,7 @@ DTEND:20261206T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fc48c5f55b5619960e483220557cd4df2348f950@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] REDMI Clip Neo 耳夹耳机浅野绿配色开售
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5317&noapp=1\n识别到的时间：12月07
@@ -182,7 +155,7 @@ DTEND:20261207T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d5a361e3bf82d03627acaaee3168d330046b8869@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 2027 款岚图泰山正式上市（具体时间
  待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -195,8 +168,22 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 END:VEVENT
 BEGIN:VEVENT
+UID:ec1cce2d239ec4e76ccfe8cd1f1924d53965c571@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[新能源汽车] 东风标致 4008 燃动版上市（具体时
+ 间待定）
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5324&noapp=1\n识别到的时间：12月08
+ 日 00:00\n可信度分数：9\nhttps://img.ithome.com/app/calendar/even
+ t_detail.html?id=5324&noapp=1
+CATEGORIES:新能源汽车
+LOCATION:线上
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+END:VEVENT
+BEGIN:VEVENT
 UID:4e5ec01ed15671ee4560a2d5d9814a4fabd2fd9b@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 凯翼 2027 款昆仑上市（具体时间待
  定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -210,7 +197,7 @@ DTEND;VALUE=DATE:20261209
 END:VEVENT
 BEGIN:VEVENT
 UID:d8eeaadb00d16ac2882fc4e508b64f20d8ce6c94@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] Nothing Ear (note) AI 耳机发布会（具体时
  间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -224,7 +211,7 @@ DTEND;VALUE=DATE:20261209
 END:VEVENT
 BEGIN:VEVENT
 UID:3f2f704f6a885366f56792e82858f3e846a32620@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 韩国反作弊系统 Detect AI 系统演示及现
  场发布（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -237,8 +224,74 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 END:VEVENT
 BEGIN:VEVENT
+UID:5f2c963b22f2a8da15140f40331c87ac12bb74d2@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[科技数码] 影石 Snap 自拍屏全新套装上线
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5330&noapp=1\n识别到的时间：12月08
+ 日 20:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5330&noapp=1
+CATEGORIES:科技数码
+LOCATION:线上
+DTSTART:20261208T120000Z
+DTEND:20261208T130000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:eef0a413d1c2fe5675531532e8d3a52fb07e191f@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[新能源汽车] 吉利银河 M8 上市（具体时间待定）
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5326&noapp=1\n识别到的时间：12月09
+ 日 00:00\n可信度分数：9\nhttps://img.ithome.com/app/calendar/even
+ t_detail.html?id=5326&noapp=1
+CATEGORIES:新能源汽车
+LOCATION:线上
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+END:VEVENT
+BEGIN:VEVENT
+UID:01c47c86d5ada818e765d5e594c0047c24f8bffe@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[科技数码] 飞牛 EVO Ultra 系列新品上市
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5331&noapp=1\n识别到的时间：12月09
+ 日 00:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5331&noapp=1
+CATEGORIES:科技数码
+LOCATION:线上
+DTSTART:20261208T160000Z
+DTEND:20261208T170000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3a11bbb6d96b89d744a3776b6dc13aae74c92c71@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[科技数码] 大疆 Osmo Pocket 4P 云台相机探索 / 长续
+ 航套装开售
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5329&noapp=1\n识别到的时间：12月09
+ 日 20:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5329&noapp=1
+CATEGORIES:科技数码
+LOCATION:线上
+DTSTART:20261209T120000Z
+DTEND:20261209T130000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d3aea2806e2d94f024d66cfb188616d9ab3d2ed0@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[科技数码] 狼蛛 GS8GT 歌词字幕音箱开售
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5323&noapp=1\n识别到的时间：12月09
+ 日 20:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5323&noapp=1
+CATEGORIES:科技数码
+LOCATION:线上
+DTSTART:20261209T120000Z
+DTEND:20261209T130000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:d155991127cca31dceb74088822b4b403638eef3@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 智己 LS9 正式亮相（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5281&noapp=1\n识别到的时间：12月10
@@ -251,7 +304,7 @@ DTEND;VALUE=DATE:20261211
 END:VEVENT
 BEGIN:VEVENT
 UID:112c8a9b4fedc3f4accafa0fe22aba9ab69972b5@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 比亚迪仰望 U9X 入驻游戏 Gran Turismo 7
  （具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -265,7 +318,7 @@ DTEND;VALUE=DATE:20261211
 END:VEVENT
 BEGIN:VEVENT
 UID:d0a86f14a04a12c32639dffcb8cbbe1a4e52a018@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 全新智己LS9发布（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5280&noapp=1\n识别到的时间：12月10
@@ -278,7 +331,7 @@ DTEND;VALUE=DATE:20261211
 END:VEVENT
 BEGIN:VEVENT
 UID:8bad871b0157917c0462a01f04447357bbbe9de7@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 追风者 暴力熊 海韵 三方联动（具体
  时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -292,7 +345,7 @@ DTEND;VALUE=DATE:20261211
 END:VEVENT
 BEGIN:VEVENT
 UID:84c6efa0c1a2eb5e7b7e99c84a4d5d648b96c560@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] Apple Kukatpally 零售店开业
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5270&noapp=1\n识别到的时间：12月10
@@ -305,7 +358,7 @@ DTEND:20261210T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:abace70d66b9be6c5d59ac9f3c2d242005ba2426@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《GTA6》独立原声配乐专辑发行（具体
  时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -318,8 +371,47 @@ DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 END:VEVENT
 BEGIN:VEVENT
+UID:c4357251ec8de2739b93cd8d5ecf3b7572996e76@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[科技数码] 字节扣子品牌升级为 TRAE 轻量版
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5328&noapp=1\n识别到的时间：12月11
+ 日 00:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5328&noapp=1
+CATEGORIES:科技数码
+LOCATION:线上
+DTSTART:20261210T160000Z
+DTEND:20261210T170000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f77e9d4eab1664659d9f4e17e1e17784df315825@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[新能源汽车] 领克 900L 正式上市（具体时间待定）
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5321&noapp=1\n识别到的时间：12月12
+ 日 00:00\n可信度分数：9\nhttps://img.ithome.com/app/calendar/even
+ t_detail.html?id=5321&noapp=1
+CATEGORIES:新能源汽车
+LOCATION:线上
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+END:VEVENT
+BEGIN:VEVENT
+UID:de2a4e060464e31d9e60a48a9677f040e814cc9a@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[手机新品] vivo S70 系列手机发布会
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5322&noapp=1\n识别到的时间：12月14
+ 日 19:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5322&noapp=1
+CATEGORIES:手机新品
+LOCATION:线上
+DTSTART:20261214T110000Z
+DTEND:20261214T120000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:735dbe962ad9a39c5a50064625c8469c7bbc5b5b@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 岚图梦想家 9 右舵版在中国香港上
  市（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -333,7 +425,7 @@ DTEND;VALUE=DATE:20261216
 END:VEVENT
 BEGIN:VEVENT
 UID:cf245d7b1e069cbdf62abb5925e5fb458191772c@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 漫威《复仇者联盟 5：毁灭之日》内地
  上映
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -347,7 +439,7 @@ DTEND:20261215T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b99367ee1cc8ca43647ccd7fd189612f848695b8@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 富士 X-T6 相机上市（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5311&noapp=1\n识别到的时间：12月17
@@ -360,7 +452,7 @@ DTEND;VALUE=DATE:20261218
 END:VEVENT
 BEGIN:VEVENT
 UID:b36ffd36c7eba8a6e7465125f28dfa11a514999c@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[手机新品] 麦芒 50 手机开售
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5316&noapp=1\n识别到的时间：12月18
@@ -373,7 +465,7 @@ DTEND:20261218T030800Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ddae5d7614c37f1c63685c757c717cba8f482955@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[新能源汽车] 蔚来 NIO Day 2026（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5256&noapp=1\n识别到的时间：12月19
@@ -386,7 +478,7 @@ DTEND;VALUE=DATE:20261220
 END:VEVENT
 BEGIN:VEVENT
 UID:a292421c0cfb4d665bf015a14e99ab94602b61b8@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《不完全燃烧》技术性测试开启（具
  体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -400,7 +492,7 @@ DTEND;VALUE=DATE:20261226
 END:VEVENT
 BEGIN:VEVENT
 UID:5f118029ec7971779264163172daf2725e08c483@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《全民突击》停运
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5057&noapp=1\n识别到的时间：12月29
@@ -413,7 +505,7 @@ DTEND:20261229T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:074e87a630dc18aeeb2a50b6814f47c7a46fd0d5@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《沙丘 3》内地上映（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5072&noapp=1\n识别到的时间：12月31
@@ -426,7 +518,7 @@ DTEND;VALUE=DATE:20270101
 END:VEVENT
 BEGIN:VEVENT
 UID:a49476928b7deabdecdf8a9399e8de6a188195fc@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 三星电子 The First Look 2027
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5315&noapp=1\n识别到的时间：01月05
@@ -439,7 +531,7 @@ DTEND:20270105T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d0575907f49e67e48ba65eda47ae715dd5ae2eda@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] AMD CES 2027 发布活动
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5206&noapp=1\n识别到的时间：01月06
@@ -452,7 +544,7 @@ DTEND:20270105T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:77dceaa7419906ae53699733d9b827d7032b4355@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 英特尔 CES 2027 主题演讲
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5302&noapp=1\n识别到的时间：01月06
@@ -465,7 +557,7 @@ DTEND:20270106T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c4f0d68d713725e4c98a2ead118be6a2ea3de637@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 技嘉 英特尔900系主板 公布
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5320&noapp=1\n识别到的时间：01月06
@@ -477,8 +569,21 @@ DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:85f3ee71c770e1801fa485ee90de23e0c166c87b@launch-calendar-bot
+DTSTAMP:20261205T013225Z
+SUMMARY:[电脑新品] 华硕 ROG CES 2027 发布会
+DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
+ lendar/event_detail.html?id=5327&noapp=1\n识别到的时间：01月06
+ 日 11:00\n可信度分数：10\nhttps://img.ithome.com/app/calendar/eve
+ nt_detail.html?id=5327&noapp=1
+CATEGORIES:电脑新品
+LOCATION:美国 内华达州 拉斯维加斯
+DTSTART:20270106T030000Z
+DTEND:20270106T040000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:02c87cbd908654d0eb90d0679562a30be843e7d7@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] iPhone 17 成为苹果史上最长寿旗舰（具
  体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -492,7 +597,7 @@ DTEND;VALUE=DATE:20270109
 END:VEVENT
 BEGIN:VEVENT
 UID:eea81df8a3727476092ba114495286b861d9ec78@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《蛋仔派对》B站渠道版终止运营
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
  lendar/event_detail.html?id=5137&noapp=1\n识别到的时间：01月09
@@ -505,7 +610,7 @@ DTEND:20270109T070000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d3339378c255384e97b13a4a2bebd36f9626e315@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《怪物猎人 Puzzles》终止运营（具体时
  间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
@@ -519,7 +624,7 @@ DTEND;VALUE=DATE:20270115
 END:VEVENT
 BEGIN:VEVENT
 UID:a78b19218d8a3dcfe2c89ef1b48e387f93bb30e3@launch-calendar-bot
-DTSTAMP:20261204T012347Z
+DTSTAMP:20261205T013225Z
 SUMMARY:[科技数码] 《原神》首家官方常设咖啡厅“原神 C
  AFE”开业（具体时间待定）
 DESCRIPTION:来源：@微醺kkkkk\n链接：https://img.ithome.com/app/ca
